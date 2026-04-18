@@ -1,0 +1,66 @@
+{
+  "users": [
+    {
+      "name": "Prince Nayak",
+      "email": "pn0562058@gmail.com",
+      "phone": "7309720610",
+      "preferredRoom": "Royal Palm Suite",
+      "favoriteServices": [
+        "Airport Transfer"
+      ],
+      "lastBookingId": "BK-1776517535686",
+      "updatedAt": "2026-04-18T13:05:35.688Z"
+    }
+  ],
+  "emails": [
+    {
+      "id": "EM-1776517641835",
+      "email": "pn0562058@gmail.com",
+      "name": "prince nayak",
+      "createdAt": "2026-04-18T13:07:21.835Z"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "BK-1776517535686",
+      "guest": {
+        "name": "Prince Nayak",
+        "email": "pn0562058@gmail.com",
+        "phone": "7309720610"
+      },
+      "roomId": "royal-palm-suite",
+      "roomName": "Royal Palm Suite",
+      "guests": 2,
+      "checkIn": "2027-02-10",
+      "checkOut": "2026-04-25",
+      "nights": 1,
+      "services": [
+        {
+          "id": "airport-transfer",
+          "name": "Airport Transfer",
+          "price": 60,
+          "description": "Private chauffeur pickup and drop-off."
+        }
+      ],
+      "specialRequest": "",
+      "total": 480,
+      "status": "confirmed",
+      "createdAt": "2026-04-18T13:05:35.687Z"
+    }
+  ],
+  "favorites": [],
+  "activity": [
+    {
+      "id": "ACT-1776517535688",
+      "type": "booking_created",
+      "text": "Prince Nayak booked Royal Palm Suite",
+      "createdAt": "2026-04-18T13:05:35.689Z"
+    },
+    {
+      "id": "ACT-1776517641836",
+      "type": "newsletter_signup",
+      "text": "pn0562058@gmail.com joined the journal list",
+      "createdAt": "2026-04-18T13:07:21.836Z"
+    }
+  ]
+}
